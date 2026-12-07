@@ -1,0 +1,77 @@
+{
+  "request": {
+    "before": {
+      "permissions": [
+        "storage"
+      ],
+      "host_permissions": [
+        "https://docs.example/*"
+      ],
+      "optional_permissions": [],
+      "optional_host_permissions": []
+    },
+    "after": {
+      "permissions": [
+        "storage",
+        "cookies"
+      ],
+      "host_permissions": [
+        "<all_urls>"
+      ],
+      "optional_permissions": [
+        "notifications"
+      ],
+      "optional_host_permissions": []
+    }
+  },
+  "result": {
+    "changes": [
+      {
+        "scope": "permissions",
+        "added": [
+          "cookies"
+        ],
+        "removed": []
+      },
+      {
+        "scope": "host_permissions",
+        "added": [
+          "<all_urls>"
+        ],
+        "removed": [
+          "https://docs.example/*"
+        ]
+      },
+      {
+        "scope": "optional_permissions",
+        "added": [
+          "notifications"
+        ],
+        "removed": []
+      },
+      {
+        "scope": "optional_host_permissions",
+        "added": [],
+        "removed": []
+      }
+    ],
+    "findings": [
+      {
+        "type": "broad_host_access_added",
+        "value": "<all_urls>",
+        "severity": "high"
+      },
+      {
+        "type": "sensitive_permission_added",
+        "value": "cookies",
+        "severity": "high"
+      }
+    ],
+    "summary": {
+      "added_count": 3,
+      "removed_count": 1,
+      "high_severity_count": 2,
+      "broad_host_access_count": 1
+    }
+  }
+}

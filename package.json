@@ -1,0 +1,21 @@
+{
+  "name": "extension-permission-diff",
+  "private": true,
+  "type": "module",
+  "scripts": {},
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@x402/core": "2.30.0",
+    "@x402/evm": "2.30.0",
+    "@x402/extensions": "2.30.0",
+    "@x402/hono": "2.30.0",
+    "hono": "4.13.23",
+    "viem": "2.58.8",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "version": "1.0.0",
+  "description": "Compare two browser extension permission manifests and classify new capabilities, broad host access and sensitive permission changes before release."
+}
